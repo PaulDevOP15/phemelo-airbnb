@@ -1,0 +1,41 @@
+.discover {
+  width: 92%;
+  max-width: 1400px;
+
+  margin: 80px auto;
+}
+
+.discover h2 {
+  margin-bottom: 30px;
+
+  font-size: 2rem;
+}
+
+.discover-grid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+
+  gap: 30px;
+}
+
+.section-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin-bottom:35px;
+}
+
+.view-all-btn{
+
+    background:none;
+    border:none;
+
+    color:#ff385c;
+
+    font-weight:600;
+
+    cursor:pointer;
+}
+

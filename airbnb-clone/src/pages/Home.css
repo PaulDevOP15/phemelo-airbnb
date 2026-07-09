@@ -1,0 +1,89 @@
+/* Homepage hero zone — black background framing navbar + hero image */
+
+.app-shell--home .app-header {
+  background: #000;
+  border-bottom: none;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.app-shell--home .category {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.app-shell--home .category:hover {
+  color: #fff;
+}
+
+.app-shell--home .category::after {
+  background: #fff;
+}
+
+.app-shell--home .category--active {
+  color: #fff;
+}
+
+.app-shell--home .host-btn,
+.app-shell--home .globe-btn,
+.app-shell--home .admin-icon {
+  color: #fff;
+}
+
+.home-hero-zone {
+  position: relative;
+  background-color: #000;
+  padding: 0 0 clamp(40px, 6vw, 72px);
+}
+
+.home-hero-zone::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 64px;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, #ffffff 100%);
+  pointer-events: none;
+}
+
+.home-hero-zone .hero {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: none;
+  height: clamp(420px, 78vh, 760px);
+  margin: 0;
+  border-radius: 0;
+  overflow: hidden;
+}
+
+.home-content {
+  position: relative;
+  z-index: 1;
+  background: #fff;
+  padding-top: clamp(8px, 2vw, 24px);
+}
+
+@media (max-width: 768px) {
+  .home-hero-zone {
+    padding-bottom: 32px;
+  }
+
+  .home-hero-zone .hero {
+    height: clamp(360px, 58vh, 520px);
+  }
+
+  .home-hero-zone::after {
+    height: 48px;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-hero-zone {
+    padding-bottom: 24px;
+  }
+
+  .home-hero-zone .hero {
+    height: clamp(300px, 52vh, 440px);
+  }
+}

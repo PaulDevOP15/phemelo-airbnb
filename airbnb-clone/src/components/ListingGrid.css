@@ -1,0 +1,8 @@
+.listing-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.listing-list .listing-card:last-child {
+  border-bottom: none;
+}

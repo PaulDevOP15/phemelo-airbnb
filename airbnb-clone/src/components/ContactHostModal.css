@@ -1,0 +1,137 @@
+.contact-host-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(0, 0, 0, 0.45);
+  animation: contact-host-fade-in 0.22s ease;
+}
+
+.contact-host-modal__panel {
+  width: 100%;
+  max-width: 520px;
+  padding: 28px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.18);
+  animation: contact-host-scale-in 0.24s ease;
+}
+
+.contact-host-modal__title {
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.contact-host-modal__label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.contact-host-modal__textarea {
+  width: 100%;
+  min-height: 160px;
+  padding: 16px;
+  border: 1px solid #dddddd;
+  border-radius: 12px;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: #222;
+  resize: vertical;
+  font-family: inherit;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-host-modal__textarea:focus {
+  outline: none;
+  border-color: #222;
+  box-shadow: 0 0 0 2px rgba(34, 34, 34, 0.08);
+}
+
+.contact-host-modal__textarea::placeholder {
+  color: #b0b0b0;
+}
+
+.contact-host-modal__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.contact-host-modal__btn {
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.contact-host-modal__btn--cancel {
+  border: 1px solid #222;
+  background: #fff;
+  color: #222;
+}
+
+.contact-host-modal__btn--cancel:hover {
+  background: #f7f7f7;
+}
+
+.contact-host-modal__btn--send {
+  border: none;
+  background: #222;
+  color: #fff;
+}
+
+.contact-host-modal__btn--send:hover {
+  background: #000;
+}
+
+@keyframes contact-host-fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes contact-host-scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-host-modal {
+    padding: 16px;
+  }
+
+  .contact-host-modal__panel {
+    padding: 22px 20px;
+  }
+
+  .contact-host-modal__actions {
+    flex-direction: column-reverse;
+  }
+
+  .contact-host-modal__btn {
+    width: 100%;
+  }
+}

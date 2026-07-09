@@ -1,0 +1,31 @@
+.my-bookings {
+  width: 100%;
+}
+
+.my-bookings .booking-card + .booking-card {
+  margin-top: 16px;
+}
+
+.booking-card {
+  padding: 24px;
+}
+
+.booking-card h2 {
+  margin-bottom: 12px;
+  font-size: 1.15rem;
+}
+
+.booking-card p {
+  margin: 8px 0;
+  color: #555;
+}
+
+.booking-card .cancel-btn {
+  margin-top: 16px;
+}
+
+@media (max-width: 768px) {
+  .booking-card {
+    padding: 20px;
+  }
+}

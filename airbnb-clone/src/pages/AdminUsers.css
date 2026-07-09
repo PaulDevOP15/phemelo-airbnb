@@ -1,0 +1,17 @@
+.admin-users {
+  width: 100%;
+}
+
+.admin-users__section {
+  margin-bottom: 40px;
+}
+
+.admin-users__section:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .admin-users__section {
+    margin-bottom: 32px;
+  }
+}

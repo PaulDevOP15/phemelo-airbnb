@@ -1,0 +1,340 @@
+/* Phase 3C — professional polish layer */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Focus accessibility */
+:focus-visible {
+  outline: 2px solid #222;
+  outline-offset: 2px;
+}
+
+button:focus:not(:focus-visible),
+a:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* Navigation active states */
+.admin-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  text-decoration: none;
+  color: #222;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.admin-icon:hover {
+  background: #f7f7f7;
+}
+
+.admin-icon.active,
+.admin-icon--active {
+  background: #fff1f3;
+  color: #ff385c;
+}
+
+.profile-dropdown__item.active,
+.profile-dropdown__item--active {
+  background: #fff1f3;
+  color: #ff385c;
+  font-weight: 600;
+}
+
+.profile-dropdown__item:focus-visible {
+  background: #f7f7f7;
+  outline-offset: -2px;
+}
+
+/* Improved dropdown animation */
+.profile-dropdown {
+  transform: translateY(-10px) scale(0.98);
+  transform-origin: top right;
+  transition:
+    opacity 0.22s cubic-bezier(0.4, 0, 0.2, 1),
+    transform 0.22s cubic-bezier(0.4, 0, 0.2, 1),
+    visibility 0.22s ease;
+}
+
+.profile-dropdown--open {
+  transform: translateY(0) scale(1);
+}
+
+/* Host sidebar navigation */
+.host-layout__link:focus-visible {
+  outline-offset: 2px;
+  background: #f7f7f7;
+}
+
+.host-layout__link.active {
+  box-shadow: inset 3px 0 0 #ff385c;
+}
+
+/* Stat cards — dashboard polish */
+.stat-card__content {
+  min-width: 0;
+}
+
+.stat-card {
+  border: 1px solid #ebebeb;
+}
+
+.stat-card--listings .stat-icon--listings {
+  background: #fff1f3;
+  color: #ff385c;
+}
+
+.stat-card--active .stat-icon--active {
+  background: #fff8e6;
+  color: #e07912;
+}
+
+.stat-card--confirmed .stat-icon--confirmed {
+  background: #edf7ed;
+  color: #008a05;
+}
+
+.stat-card--cancelled .stat-icon--cancelled {
+  background: #fdecea;
+  color: #c13515;
+}
+
+.stat-card--bookings .stat-icon--bookings {
+  background: #e8f4fd;
+  color: #0073e6;
+}
+
+.stat-card--users .stat-icon--users {
+  background: #f3eeff;
+  color: #7b2cbf;
+}
+
+.stat-card--revenue .stat-icon--revenue {
+  background: #edf7ed;
+  color: #008a05;
+}
+
+.admin-stats--host {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+/* Tables — sticky headers, hover, spacing */
+.table-scroll {
+  border-radius: var(--radius-md);
+  border: 1px solid #ebebeb;
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+}
+
+.table-scroll .booking-table,
+.table-scroll .admin-users__table,
+.table-scroll table {
+  margin: 0;
+  border: none;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+.booking-table thead th,
+.admin-users__table thead th,
+.view-listings thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: #f7f7f7;
+  box-shadow: 0 1px 0 #ebebeb;
+}
+
+.booking-table tbody tr,
+.admin-users__table tbody tr,
+.view-listings tbody tr {
+  transition: background 0.15s ease;
+}
+
+.booking-table tbody tr:hover,
+.admin-users__table tbody tr:hover,
+.view-listings tbody tr:hover {
+  background: #fafafa;
+}
+
+.booking-table th,
+.booking-table td,
+.admin-users__table th,
+.admin-users__table td,
+.view-listings th,
+.view-listings td {
+  padding: 16px 18px;
+  vertical-align: middle;
+}
+
+/* Status badges polish */
+.status {
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.status.pending {
+  background: #fff8e6;
+  color: #b45309;
+  border: 1px solid #fcd34d;
+}
+
+.status.confirmed {
+  background: #edf7ed;
+  color: #008a05;
+  border: 1px solid #86efac;
+}
+
+.status.cancelled {
+  background: #fdecea;
+  color: #c13515;
+  border: 1px solid #fca5a5;
+}
+
+/* Favorites heart animation */
+.listing-card__favourite--animating {
+  animation: heart-bounce 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.listing-card__favourite--active {
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(255, 56, 92, 0.25);
+}
+
+@keyframes heart-bounce {
+  0% {
+    transform: scale(1);
+  }
+
+  30% {
+    transform: scale(1.35);
+  }
+
+  60% {
+    transform: scale(0.9);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Booking card polish */
+.details-layout .booking-card {
+  top: 96px;
+  align-self: start;
+  transition: box-shadow 0.25s ease;
+}
+
+.details-layout .booking-card:hover {
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.1);
+}
+
+.booking-card__inputs {
+  transition: border-color 0.2s ease;
+}
+
+.booking-card__inputs:focus-within {
+  border-color: #222;
+}
+
+.price-breakdown p {
+  line-height: 1.5;
+}
+
+/* Listing details typography & spacing */
+.location-details .host-section h2 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.location-details .host-section p {
+  color: #717171;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.location-details .section-divider {
+  margin: 40px 0;
+}
+
+.location-details .amenities-grid {
+  gap: 18px 32px;
+}
+
+.location-details .amenity-row {
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.location-details .reviews-grid {
+  gap: 28px 24px;
+}
+
+.location-details .review-card {
+  transition: transform 0.2s ease;
+}
+
+.location-details .review-card:hover {
+  transform: translateY(-2px);
+}
+
+.location-details .gallery {
+  margin-bottom: 56px;
+}
+
+.location-details .gallery__grid {
+  gap: 10px;
+}
+
+/* Responsive overflow fixes */
+.app-main {
+  overflow-x: hidden;
+}
+
+@media (max-width: 1024px) {
+  .admin-stats,
+  .admin-stats--host {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-stats,
+  .admin-stats--host {
+    grid-template-columns: 1fr;
+  }
+
+  .details-layout .booking-card {
+    position: static;
+    top: auto;
+    margin-top: 8px;
+  }
+
+  .location-details {
+    padding: 20px 16px 64px;
+  }
+
+  .location-details .section-divider {
+    margin: 32px 0;
+  }
+
+  .location-details .amenities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .host-layout__content {
+    padding: 20px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .stat-card p {
+    font-size: 1.75rem;
+  }
+}

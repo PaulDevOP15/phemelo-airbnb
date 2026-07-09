@@ -1,0 +1,102 @@
+.future-getaways {
+  width: 92%;
+  max-width: 1400px;
+
+  margin: 90px auto;
+}
+
+.future-getaways h2 {
+  font-size: 2rem;
+
+  margin-bottom: 35px;
+}
+
+.tabs-container {
+  display: flex;
+
+  gap: 15px;
+
+  border-bottom: 1px solid #ddd;
+
+  margin-bottom: 35px;
+
+  overflow-x: auto;
+}
+
+.tabs-container button {
+  border: none;
+
+  background: transparent;
+
+  padding: 16px 5px;
+
+  cursor: pointer;
+
+  font-size: 15px;
+
+  color: #666;
+
+  transition: 0.3s;
+
+  white-space: nowrap;
+}
+
+.tabs-container button:hover {
+  color: black;
+}
+
+.active-tab {
+  color: black !important;
+
+  border-bottom: 2px solid black;
+}
+
+.tab-content {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 30px;
+}
+
+.destination-item {
+  padding: 10px 0;
+
+  transition: 0.3s;
+}
+
+.destination-item h4 {
+  font-size: 17px;
+
+  font-weight: 600;
+
+  color: #222;
+
+  margin-bottom: 6px;
+}
+
+.destination-item span {
+  color: #717171;
+
+  font-size: 14px;
+}
+
+.destination-item:hover {
+  transform: translateX(6px);
+}
+
+.destination-item:hover h4 {
+  color: #ff385c;
+}
+
+@media (max-width: 900px) {
+  .tab-content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .tab-content {
+    grid-template-columns: 1fr;
+  }
+}

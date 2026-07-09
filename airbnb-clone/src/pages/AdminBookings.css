@@ -1,0 +1,48 @@
+.admin-bookings {
+  width: 100%;
+}
+
+.admin-bookings .booking-table td:last-child {
+  white-space: nowrap;
+}
+
+.status {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: capitalize;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.status.pending {
+  background: #fff8e6;
+  color: #b45309;
+  border: 1px solid #fcd34d;
+}
+
+.status.confirmed {
+  background: #edf7ed;
+  color: #008a05;
+  border: 1px solid #86efac;
+}
+
+.status.cancelled {
+  background: #fdecea;
+  color: #c13515;
+  border: 1px solid #fca5a5;
+}
+
+.confirm-btn,
+.cancel-btn {
+  margin-right: 8px;
+  margin-bottom: 4px;
+}
+
+@media (max-width: 768px) {
+  .admin-bookings h1 {
+    margin-bottom: 20px;
+  }
+}

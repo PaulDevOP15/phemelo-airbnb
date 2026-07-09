@@ -1,0 +1,104 @@
+.meet-host {
+  padding: 8px 0;
+}
+
+.meet-host__title {
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin-bottom: 28px;
+}
+
+.meet-host__card {
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+  padding: 32px;
+  border: 1px solid #ebebeb;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.meet-host__avatar,
+.meet-host__avatar-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.meet-host__avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.meet-host__avatar-img {
+  object-fit: cover;
+}
+
+.meet-host__content {
+  flex: 1;
+  min-width: 0;
+}
+
+.meet-host__intro {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 12px;
+}
+
+.meet-host__bio {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: #484848;
+  margin-bottom: 24px;
+  max-width: 560px;
+}
+
+.meet-host__languages h3 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+.meet-host__languages p {
+  font-size: 0.95rem;
+  color: #484848;
+  margin-bottom: 24px;
+}
+
+.meet-host__contact-btn {
+  padding: 12px 24px;
+  border: 1px solid #222;
+  border-radius: 8px;
+  background: #fff;
+  color: #222;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.2s ease;
+}
+
+.meet-host__contact-btn:hover {
+  background: #f7f7f7;
+}
+
+@media (max-width: 768px) {
+  .meet-host__card {
+    flex-direction: column;
+    padding: 24px;
+    gap: 20px;
+  }
+
+  .meet-host__avatar,
+  .meet-host__avatar-img {
+    width: 72px;
+    height: 72px;
+  }
+}

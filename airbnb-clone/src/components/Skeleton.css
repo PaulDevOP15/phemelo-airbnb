@@ -1,0 +1,156 @@
+.listing-card--skeleton {
+  pointer-events: none;
+}
+
+.listing-card-skeleton__image {
+  width: 100%;
+  height: 200px;
+  border-radius: 12px;
+}
+
+.listing-card-skeleton__body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.listing-card-skeleton__price {
+  width: 90px;
+  height: 28px;
+  border-radius: 8px;
+}
+
+.skeleton-line {
+  height: 14px;
+  border-radius: 6px;
+}
+
+.skeleton-line--title {
+  width: 70%;
+  height: 18px;
+}
+
+.skeleton-line--short {
+  width: 40%;
+}
+
+.skeleton-line--medium {
+  width: 55%;
+}
+
+.skeleton-line--long {
+  width: 85%;
+}
+
+.gallery-skeleton {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 8px;
+  height: 480px;
+  margin-bottom: 48px;
+}
+
+.gallery-skeleton__cover {
+  border-radius: 14px;
+  height: 100%;
+}
+
+.gallery-skeleton__side {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 8px;
+}
+
+.gallery-skeleton__tile {
+  border-radius: 14px;
+}
+
+.table-skeleton {
+  border: 1px solid #ebebeb;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.table-skeleton__header {
+  height: 48px;
+  border-radius: 0;
+}
+
+.table-skeleton__row {
+  display: grid;
+  gap: 12px;
+  padding: 14px 16px;
+  border-top: 1px solid #ebebeb;
+}
+
+.table-skeleton__cell {
+  height: 16px;
+  border-radius: 6px;
+}
+
+.booking-cards-skeleton {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.booking-card--skeleton {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.booking-card-skeleton__button {
+  width: 140px;
+  height: 38px;
+  border-radius: 8px;
+  margin-top: 8px;
+}
+
+.admin-card--skeleton {
+  pointer-events: none;
+}
+
+.admin-listing-skeleton__image {
+  width: 300px;
+  min-height: 200px;
+  flex-shrink: 0;
+  border-radius: 0;
+}
+
+.admin-listing-skeleton__content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 25px;
+}
+
+.location-details-skeleton__title {
+  width: 50%;
+  height: 32px;
+  margin-bottom: 24px;
+}
+
+.booking-card-skeleton {
+  width: 100%;
+  min-height: 320px;
+  border-radius: 16px;
+}
+
+@media (max-width: 768px) {
+  .gallery-skeleton {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .gallery-skeleton__cover {
+    height: 260px;
+  }
+
+  .table-skeleton__row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
