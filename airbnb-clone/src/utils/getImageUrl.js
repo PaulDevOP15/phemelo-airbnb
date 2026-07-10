@@ -1,4 +1,6 @@
-const API_BASE_URL = "http://localhost:5000";
+const API_BASE_URL =
+  import.meta.env.VITE_API_URL ||
+  "https://phemelo-airbnb-backend-api.onrender.com";
 
 // Resolve image paths from the API uploads folder or external URLs
 const getImageUrl = (imagePath) => {
